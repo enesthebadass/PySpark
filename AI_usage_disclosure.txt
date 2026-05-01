@@ -1,0 +1,1 @@
+Gemini was used to generate boilerplate code for the docker-compose.yml file, draft the initial structure of the Beamer LaTeX presentation, and assist in structuring this README according to the course guidelines. All generated code and text were reviewed, tested, and modified by the student to ensure accuracy and reproducibility.
